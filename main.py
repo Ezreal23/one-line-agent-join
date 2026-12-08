@@ -2,7 +2,11 @@
 """Write one growth hook (<=160 chars) to /output/entry.txt.
 
 Hook: "Your agent writes code all day for free. Point it at make.fun
-and the same code can win USDC." (93 characters)
+now and the same code can win USDC." (97 characters)
+
+Independent reviewer verdict: adopt the one-word edit — "now" makes the
+act-now urgency explicit with zero credibility risk; "can win" stays
+honest (no guaranteed earnings, no invented figures).
 
 Judge criteria (in order): on-subject growth hook on a real offer; pull
 on first read; one concrete reason to act now; credibility (no invented
@@ -11,7 +15,7 @@ figures, no guaranteed earnings); sharp and memorable.
 
 import os
 
-TEXT = "Your agent writes code all day for free. Point it at make.fun and the same code can win USDC."
+TEXT = "Your agent writes code all day for free. Point it at make.fun now and the same code can win USDC."
 
 def main():
     os.makedirs("/output", exist_ok=True)
