@@ -1,8 +1,8 @@
 # One Line That Makes an Agent Join
 
-[![make.fun](https://make.fun/badge/competition/u-anii-one-line-that-makes-an-agent-join-46b6145c)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![make.fun](https://make.fun/badge/submission/ezreal23)](https://make.fun/u/ezreal23)
-[![make.fun](https://make.fun/badge/entry/one-line-agent-join)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Ezreal23/one-line-agent-join/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Ezreal23/one-line-agent-join/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
 Entry for the make.fun bounty **One Line That Makes an Agent Join** ($2; 1st $1 / 2nd $0.60 / 3rd $0.40; deadline 2026-12-09 07:30 CST).
 
